@@ -36,12 +36,10 @@ const ownedPhotoRows = [
     'M368 217 Q465 202 557 221 L558 309 Q567 328 560 332 L547 341 L547 362 C601 384 624 425 624 481 Q624 535 601 595 L584 634 Q586 662 612 708 L612 960 Q629 991 620 1007 C580 1047 340 1046 303 1010 Q293 992 306 970 L308 712 Q329 661 332 635 C303 561 296 501 309 449 Q323 401 363 375 L374 354 L373 337 Q358 334 366 321 Z', [361,725], [961,1025]],
   ['water-geranium','370 ml','El Jawhara - Eau de géranium - 370 ml.jpeg',
     'M440 166 Q510 154 590 172 L591 242 Q597 256 589 262 L576 275 C566 316 568 383 569 432 L578 479 C605 519 626 554 626 608 L613 1020 Q612 1090 595 1127 L585 1158 Q559 1200 478 1198 C400 1204 349 1178 341 1138 L343 1074 L360 702 L367 617 C374 554 405 510 429 485 Q447 464 447 438 L452 275 Q436 268 439 256 Z', [276,623], [1110,1198]],
-  ['water-fleur-oranger','370 ml',"El Jawhara - Eau de fleur d'oranger - 370 ml.jpeg",
-    'M431 35 Q482 20 538 35 L546 53 L546 89 Q554 107 550 133 L547 267 L548 292 C552 329 579 365 589 400 Q599 436 599 485 L595 1090 Q593 1129 567 1145 C510 1165 389 1167 347 1144 Q326 1133 322 1102 L327 481 Q331 436 350 402 C366 369 394 337 400 307 L408 276 L410 110 Q407 67 425 44 Z', [275,606], [1080,1160]],
   ['water-rose','370 ml','El Jawhara - Eau de rose - 370 ml.jpeg',
     'M406 121 Q478 110 546 123 L548 190 L546 203 Q557 209 548 215 L547 433 C548 463 585 477 598 515 Q611 551 610 588 L606 1044 Q606 1077 588 1089 C553 1119 405 1120 373 1104 Q352 1094 351 1060 L353 564 C353 513 371 483 400 454 Q408 440 409 422 L410 216 Q399 212 399 207 L405 201 Z', [216,593], [1068,1118]],
   ['water-fleur-oranger','1 L',"El Jawhara - Eau de fleur d'oranger - 1 L.jpeg",
-    'M447 235 Q511 227 572 242 L573 283 Q583 296 574 303 L565 317 C581 365 605 415 616 468 Q624 511 624 563 L616 1121 Q608 1162 568 1179 C504 1205 401 1196 362 1178 Q344 1165 340 1130 L340 560 C343 489 364 451 389 413 L423 354 Q440 328 441 311 L441 303 Q428 298 438 289 Z', [318,647], [1070,1190]],
+    'M464 215 C488 210 549 212 570 219 Q579 222 580 231 L579 254 L577 263 L576 278 L578 283 Q585 287 578 291 L567 294 L567 310 Q582 316 595 330 C617 351 628 384 634 421 L643 480 Q647 514 646 557 L641 666 Q638 677 642 686 L625 990 L617 1136 Q615 1172 600 1191 C575 1210 535 1215 492 1215 C444 1215 398 1209 375 1195 Q351 1182 347 1148 L345 1105 L349 990 L356 693 Q352 679 356 665 L357 572 C358 533 361 494 370 454 L390 378 Q399 347 420 330 Q438 315 457 309 L459 294 L451 291 Q444 288 451 284 L452 275 L450 256 L452 230 Q452 219 464 215 Z', [313,662], [1074,1211], { glassOpacity: .88, glassFeather: 12 }],
   ['water-rose','1 L','El Jawhara - Eau de rose - 1 L.jpeg',
     'M435 285 Q490 277 537 292 L538 337 Q548 351 540 356 L535 368 C551 407 583 448 597 491 Q613 539 612 590 L612 1134 Q607 1161 577 1176 C524 1201 405 1198 367 1179 Q349 1162 344 1140 L342 594 Q343 540 363 498 C382 454 416 405 429 372 L429 359 Q417 353 430 342 Z', [371,678], [1060,1185]],
   ['water-geranium','1 L','El Jawhara - Eau de géranium - 1 L.jpeg',
@@ -76,13 +74,32 @@ const ownedPhotoRows = [
   // Label « بنكهة الاناناس »: pineapple only, earlier filed as Ananas & orange 1 L.
   ['juice-ananas','1 L plastique','El Jawhara - Jus Ananas - 1 L plastique.jpeg'],
   // Transparent cut-out supplied by El Jawhara (6 Nov 2026), label « حامض خلي مخفف كريستال ».
-  ['vinegar-cristal','5 L','El Jawhara - Vinaigre cristal - 5 L.png']
+  ['vinegar-cristal','5 L','El Jawhara - Vinaigre cristal - 5 L.png'],
+  // WhatsApp photos received 15 Dec 2026; volumes read from the photographed labels.
+  ["syrup-anis","1 L","El Jawhara - Sirop Anis - 1 L verre.jpeg"],
+  ["juice-pistache","900 ml","El Jawhara - Jus Pistache - 900 ml verre.jpeg"],
+  ["juice-citron-amande","900 ml","El Jawhara - Jus Citron et amande - 900 ml verre.jpeg"],
+  ["juice-citron","900 ml","El Jawhara - Jus Citron - 900 ml verre.jpeg"],
+  ["syrup-orgeat","750 ml","Perla - Sirop Orgeat - 750 ml.jpeg"],
+  ["syrup-menthe","900 ml verre","Perla - Sirop Menthe - 900 ml verre.jpeg"],
+  ["vinegar-colore","900 ml","El Jawhara - Vinaigre coloré - 900 ml verre.jpeg"],
+  ["vinegar-pomme","370 ml verre","El Jawhara - Vinaigre goût pomme - 370 ml verre.jpeg"],
+  ["vinegar-ail","370 ml verre","El Jawhara - Vinaigre goût ail - 370 ml verre.jpeg","M458 133 Q491 129 529 132 L540 137 L547 136 Q550 146 541 150 L539 151 Q553 157 559 170 L559 189 Q565 192 566 202 L566 231 Q566 237 562 241 L565 372 L567 432 Q568 453 581 467 C610 495 628 529 628 574 L632 1108 Q632 1145 612 1165 C584 1185 529 1194 483 1189 C435 1185 404 1173 393 1155 Q386 1144 385 1111 L378 576 Q375 540 395 509 Q407 489 425 473 Q436 461 438 445 L441 381 L440 247 Q435 243 435 233 L435 202 Q435 195 439 191 L439 172 Q442 161 460 152 L462 149 Q459 145 455 142 Z",[380,678],[1114,1189]],
+  ["vinegar-cristal","370 ml verre","El Jawhara - Vinaigre cristal - 370 ml verre.jpeg","M427 238 Q471 225 517 237 L527 261 L532 436 Q527 479 564 520 Q598 554 598 597 L602 1095 Q602 1136 573 1152 Q497 1176 430 1158 Q390 1150 389 1109 L375 594 Q372 558 398 520 Q428 479 428 446 L424 263 Z",[435,692],[1090,1166]],
+  ["vinegar-citron","370 ml verre","El Jawhara - Vinaigre goût citron - 370 ml verre.jpeg","M421 128 Q464 111 511 126 L528 144 L531 329 L534 415 Q537 450 571 485 Q603 519 604 570 L608 1138 Q602 1183 557 1200 Q474 1229 403 1204 Q365 1190 363 1148 L341 573 Q339 533 368 496 Q402 455 402 424 L405 326 L402 149 Z",[327,685],[1130,1213]],
+  ["water-geranium","370 ml verre","El Jawhara - Eau de géranium - 370 ml verre.jpeg","M433 137 Q478 121 530 141 L542 164 L543 369 Q543 411 575 449 Q609 486 607 534 L609 1128 Q604 1181 563 1193 Q486 1210 418 1185 Q373 1169 372 1132 L355 552 Q352 500 380 469 Q410 431 413 387 L412 166 Z",[369,721],[1104,1196]],
+  ["water-fleur-oranger","370 ml verre","El Jawhara - Eau de fleur d'oranger - 370 ml verre.jpeg","M433 111 Q482 98 524 106 L535 134 L541 354 L542 411 Q540 446 569 480 Q600 519 598 565 L604 1151 Q601 1192 567 1205 Q479 1231 400 1206 Q360 1193 359 1156 L336 563 Q335 520 365 485 Q395 452 398 412 L399 354 L398 143 Z",[355,728],[1143,1216]],
+  ["water-rose","370 ml verre","El Jawhara - Eau de rose - 370 ml verre.jpeg","M439 168 Q479 150 531 161 L540 187 L546 407 L549 463 Q551 495 583 528 Q618 560 617 606 L628 1195 Q622 1238 584 1251 Q499 1278 423 1250 Q382 1236 382 1195 L361 608 Q358 561 386 526 Q416 491 416 457 L415 408 L412 194 Z",[407,722],[1174,1259]],
+  ["syrup-grenadine","750 ml","Perla - Sirop Grenadine - 750 ml.jpeg"]
 ];
 // Extra views of the same product and size: shown as a gallery, never as extra listings.
 const galleryPhotoRows = [
   ['juice-citron','1 L','El Jawhara - Jus Citron - 1 L - vue 2.jpeg'],
   ['water-rose','220 ml droite','El Jawhara - Eau de rose - 220 ml droite - vue 2.jpeg'],
-  ['water-fleur-oranger','220 ml',"El Jawhara - Eau de fleur d'oranger - 220 ml - vue 2.jpeg"]
+  ['water-fleur-oranger','220 ml',"El Jawhara - Eau de fleur d'oranger - 220 ml - vue 2.jpeg"],
+  // Same 37 cl glass bottle: preserve the earlier photo as a gallery view, not a duplicate shop card.
+  ['water-fleur-oranger','370 ml verre',"El Jawhara - Eau de fleur d'oranger - 370 ml.jpeg",
+    'M431 35 Q482 20 538 35 L546 53 L546 89 Q554 107 550 133 L547 267 L548 292 C552 329 579 365 589 400 Q599 436 599 485 L595 1090 Q593 1129 567 1145 C510 1165 389 1167 347 1144 Q326 1133 322 1102 L327 481 Q331 436 350 402 C366 369 394 337 400 307 L408 276 L410 110 Q407 67 425 44 Z', [275,606], [1080,1160]]
 ];
 // Perla studio photos (one per product): cut-out name in assets/products → original file in Img/Products.
 const studioPhotoFiles = {
@@ -115,9 +132,9 @@ const studioPhotoFiles = {
 const photoStem = (productId, size) => `owned-${productId}-${size.replace(/\s/g,'').toLowerCase()}`;
 const galleryCount = {};
 const ownedPhotos = [
-  ...ownedPhotoRows.map(([productId,size,filename,outline,glassTop,glassBase]) => {
+  ...ownedPhotoRows.map(([productId,size,filename,outline,glassTop,glassBase,refinement = {}]) => {
     const stem = photoStem(productId, size);
-    return { productId, size, role: 'primary', source: `Img/Products/${filename}`, image: `assets/products/${stem}.png`, workingFile: `${stem}.jpg`, outline, glassTop, glassBase };
+    return { productId, size, role: 'primary', source: `Img/Products/${filename}`, image: `assets/products/${stem}.png`, workingFile: `${stem}.jpg`, outline, glassTop, glassBase, ...refinement };
   }),
   ...galleryPhotoRows.map(([productId,size,filename,outline,glassTop,glassBase]) => {
     const key = `${productId}:${size}`;

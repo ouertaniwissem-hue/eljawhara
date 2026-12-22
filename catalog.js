@@ -71,7 +71,7 @@ catalogRows.push(
 const extraProductRows = [
   ['colorant', 'blanc', 'Perla', 'Blanc', 'أبيض', 'Colorant alimentaire Perla — blanc.', 'ملوّن غذائي بيرلا — أبيض.'],
   ['juice', 'peche', 'El Jawhara', 'Pêche', 'خوخ', 'Boisson concentrée à la pulpe de pêche', 'مشروب مركّز بلب الخوخ'],
-  ['syrup', 'anis', 'El Jawhara', 'Anis', 'يانسون', 'Sirop El Jawhara au goût anis', 'شراب الجوهرة بنكهة اليانسون'],
+  ['syrup', 'anis', 'El Jawhara', 'Anis', 'بسباس', 'Sirop El Jawhara au goût anis', 'شراب الجوهرة بنكهة البسباس'],
   ['syrup', 'rose', 'El Jawhara', 'Rose', 'ورد', 'Sirop El Jawhara au goût rose', 'شراب الجوهرة بنكهة الورد'],
   ['syrup', 'citron-jawhara', 'El Jawhara', 'Citron El Jawhara', 'ليمون الجوهرة', 'Sirop El Jawhara au goût citron', 'شراب الجوهرة بنكهة الليمون'],
   ['syrup', 'orange-jawhara', 'El Jawhara', 'Orange El Jawhara', 'برتقال الجوهرة', 'Sirop El Jawhara au goût orange', 'شراب الجوهرة بنكهة البرتقال'],
@@ -123,17 +123,21 @@ const articleRows = [
   ['syrup-citron', '900 ml', 'SP012'], ['syrup-ananas', '750 ml', 'SP017'], ['syrup-pistache', '900 ml', 'SP018'],
   ['syrup-orange', '750 ml', 'S050'], ['syrup-orange', '900 ml', 'SP021'],
   ['water-fleur-oranger', '220 ml', 'E013'], ['water-fleur-oranger', '220 ml droite', 'E019'], ['water-fleur-oranger', '370 ml', 'E010?'], ['water-fleur-oranger', '750 ml', 'E004'], ['water-fleur-oranger', '1 L', 'E001'],
-  ['water-rose', '220 ml', 'E014'], ['water-rose', '220 ml droite', 'E017'], ['water-rose', '370 ml', 'E011? E016?'], ['water-rose', '370 ml verre', 'E008?'], ['water-rose', '750 ml', 'E005'], ['water-rose', '1 L', 'E002'],
-  ['water-geranium', '220 ml', 'E015'], ['water-geranium', '220 ml droite', 'E018'], ['water-geranium', '370 ml', 'E012?'], ['water-geranium', '370 ml verre', 'E009?'], ['water-geranium', '750 ml', 'E006'], ['water-geranium', '1 L', 'E003'],
+  ['water-rose', '220 ml', 'E014'], ['water-rose', '220 ml droite', 'E017'], ['water-rose', '370 ml', 'E011? E016?'], ['water-rose', '370 ml verre', 'E008'], ['water-rose', '750 ml', 'E005'], ['water-rose', '1 L', 'E002'],
+  ['water-geranium', '220 ml', 'E015'], ['water-geranium', '220 ml droite', 'E018'], ['water-geranium', '370 ml', 'E012?'], ['water-geranium', '370 ml verre', 'E009'], ['water-geranium', '750 ml', 'E006'], ['water-geranium', '1 L', 'E003'],
   // « Vinaigre marron » in the Excel is the coloured vinegar (dark label « حامض خلي مخفف و ملون »).
   ['vinegar-colore', '220 ml', 'V016?'], ['vinegar-colore', '220 ml ronde', 'V020'], ['vinegar-colore', '370 ml', 'V015'], ['vinegar-colore', '370 ml verre', 'V009'],
   ['vinegar-colore', '750 ml', 'V004'], ['vinegar-colore', '1 L', 'V001'],
   ['vinegar-clair', '220 ml', ''], ['vinegar-clair', '220 ml ronde', 'V0120?'],
-  ['vinegar-pomme', '370 ml', 'V011?'], ['vinegar-pomme', '370 ml verre', 'V006?'], ['vinegar-citron', '370 ml', 'V012?'], ['vinegar-citron', '370 ml verre', 'V007?'],
-  ['vinegar-ail', '370 ml', 'V013?'], ['vinegar-ail', '370 ml verre', 'V008?'],
-  ['vinegar-cristal', '370 ml', 'V014?'], ['vinegar-cristal', '370 ml verre', 'V010?'], ['vinegar-cristal', '220 ml', 'V017'], ['vinegar-cristal', '220 ml ronde', 'V019'],
+  ['vinegar-pomme', '370 ml', 'V011?'], ['vinegar-pomme', '370 ml verre', 'V006'], ['vinegar-citron', '370 ml', 'V012?'], ['vinegar-citron', '370 ml verre', 'V007'],
+  ['vinegar-ail', '370 ml', 'V013?'], ['vinegar-ail', '370 ml verre', 'V008'],
+  ['vinegar-cristal', '370 ml', 'V014?'], ['vinegar-cristal', '370 ml verre', 'V010'], ['vinegar-cristal', '220 ml', 'V017'], ['vinegar-cristal', '220 ml ronde', 'V019'],
   ['vinegar-cristal', '750 ml', 'V005'], ['vinegar-cristal', '1 L', 'V002'], ['vinegar-cristal', '5 L', 'V021 V018'],
-  ['vinegar-verre', '900 ml', 'V003?']
+  ['vinegar-verre', '900 ml', 'V003?'],
+  // Additional photographed formats (15 Dec 2026); no article code is inferred from a different volume.
+  ['juice-pistache', '900 ml', ''], ['juice-citron-amande', '900 ml', ''], ['juice-citron', '900 ml', ''],
+  ['syrup-menthe', '900 ml verre', ''], ['syrup-grenadine', '750 ml', ''],
+  ['water-fleur-oranger', '370 ml verre', ''], ['vinegar-colore', '900 ml', '']
 ];
 const tintFor = category => category === 'juice' ? '#eaf1df' : category === 'aroma' ? '#f7efdb' : category === 'vinegar' ? '#f3f1dc' : '#e5f0ed';
 const products = catalogRows.map(([category, slug, fr, ar, source, labelFr, labelAr]) => ({
@@ -203,6 +207,8 @@ const glassSyrupCodes = new Set(['PF_S001', 'PF_S002', 'PF_S003', 'PF_S004', 'PF
 const materialFor = (product, size) => {
   const [amount, unit, packaging] = size.split(' ');
   if (packaging === 'verre' || packaging === 'plastique') return packaging;
+  // The old Fleur d'oranger 370 ml glass photo is now a gallery view of the explicit glass variant.
+  // The unsuffixed, unphotographed E010 variant remains plastic as specified in the Excel.
   if (size === 'bottle' || ['aroma', 'colorant'].includes(product.category)) return null;
   const ml = parseFloat(amount) * (unit === 'L' ? 1000 : 1);
   if (product.category === 'juice') return ml < 1000 || (product.variants.find(variant => variant.size === size).codes || []).some(code => glassSyrupCodes.has(code)) ? 'verre' : 'plastique';
