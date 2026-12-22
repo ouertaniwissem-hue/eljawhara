@@ -71,7 +71,7 @@ catalogRows.push(
 const extraProductRows = [
   ['colorant', 'blanc', 'Perla', 'Blanc', 'أبيض', 'Colorant alimentaire Perla — blanc.', 'ملوّن غذائي بيرلا — أبيض.'],
   ['juice', 'peche', 'El Jawhara', 'Pêche', 'خوخ', 'Boisson concentrée à la pulpe de pêche', 'مشروب مركّز بلب الخوخ'],
-  ['syrup', 'anis', 'El Jawhara', 'Anis', 'بسباس', 'Sirop El Jawhara au goût anis', 'شراب الجوهرة بنكهة البسباس'],
+  ['syrup', 'anis', 'El Jawhara', 'Fenouil', 'بسباس', 'Sirop El Jawhara au goût fenouil', 'شراب الجوهرة بنكهة البسباس'],
   ['syrup', 'rose', 'El Jawhara', 'Rose', 'ورد', 'Sirop El Jawhara au goût rose', 'شراب الجوهرة بنكهة الورد'],
   ['syrup', 'citron-jawhara', 'El Jawhara', 'Citron El Jawhara', 'ليمون الجوهرة', 'Sirop El Jawhara au goût citron', 'شراب الجوهرة بنكهة الليمون'],
   ['syrup', 'orange-jawhara', 'El Jawhara', 'Orange El Jawhara', 'برتقال الجوهرة', 'Sirop El Jawhara au goût orange', 'شراب الجوهرة بنكهة البرتقال'],

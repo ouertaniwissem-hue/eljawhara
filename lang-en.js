@@ -96,7 +96,7 @@ categoryLabels.syrup.en = 'Dessert syrups'; categoryLabels.water.en = 'Floral wa
 const englishFlavours = {
   fraise: 'Strawberry', orange: 'Orange', ananas: 'Pineapple', raisin: 'Grape', noisette: 'Hazelnut', framboise: 'Raspberry', miel: 'Honey', banane: 'Banana',
   cerise: 'Cherry', pistache: 'Pistachio', grenade: 'Pomegranate', caramel: 'Caramel', chocolat: 'Chocolate', vanille: 'Vanilla', amande: 'Almond',
-  'fleur-oranger': 'Orange blossom', rose: 'Rose', citron: 'Lemon', geranium: 'Geranium', menthe: 'Mint', grenadine: 'Grenadine', orgeat: 'Orgeat', anis: 'Anise',
+  'fleur-oranger': 'Orange blossom', rose: 'Rose', citron: 'Lemon', geranium: 'Geranium', menthe: 'Mint', grenadine: 'Grenadine', orgeat: 'Orgeat', anis: 'Fennel',
   vert: 'Green', rouge: 'Red', bleu: 'Blue', jaune: 'Yellow', blanc: 'White'
 };
 const englishProducts = {

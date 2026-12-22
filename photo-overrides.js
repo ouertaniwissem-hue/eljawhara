@@ -76,7 +76,7 @@ const ownedPhotoRows = [
   // Transparent cut-out supplied by El Jawhara (6 Nov 2026), label « حامض خلي مخفف كريستال ».
   ['vinegar-cristal','5 L','El Jawhara - Vinaigre cristal - 5 L.png'],
   // WhatsApp photos received 15 Dec 2026; volumes read from the photographed labels.
-  ["syrup-anis","1 L","El Jawhara - Sirop Anis - 1 L verre.jpeg"],
+  ["syrup-anis","1 L","El Jawhara - Sirop Fenouil - 1 L verre.jpeg"],
   ["juice-pistache","900 ml","El Jawhara - Jus Pistache - 900 ml verre.jpeg"],
   ["juice-citron-amande","900 ml","El Jawhara - Jus Citron et amande - 900 ml verre.jpeg"],
   ["juice-citron","900 ml","El Jawhara - Jus Citron - 900 ml verre.jpeg"],
